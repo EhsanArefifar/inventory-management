@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,11 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: '発注済みオーダー',
+    noSubmittedOrders: '補充発注はまだ送信されていません。',
+    placeRestockOrder: '補充発注を計画する',
+    submittedStatus: '発注済み',
+    daysCount: '{count}日',
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -125,7 +131,10 @@ export default {
       totalValue: '合計金額',
       status: 'ステータス',
       expectedDelivery: '予定配達日',
-      actualDelivery: '実際の配達日'
+      actualDelivery: '実際の配達日',
+      submittedDate: '発注日',
+      totalCost: '合計費用',
+      leadTime: 'リードタイム'
     }
   },
 
@@ -186,6 +195,42 @@ export default {
       trend: 'トレンド',
       period: '期間'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    subtitle: '需要が増加している品目の補充発注を予算内で計画します',
+    budget: '補充予算',
+    candidates: '補充候補',
+    noCandidates: '補充が必要な品目はありません。予測需要が現在の需要を上回っていません。',
+    table: {
+      sku: 'SKU',
+      itemName: '品目名',
+      trend: 'トレンド',
+      recommendedQty: '推奨数量',
+      unitCost: '単価',
+      lineTotal: '小計',
+      leadTime: 'リードタイム'
+    },
+    partialFill: '{gap}中{qty}',
+    partial: '一部',
+    days: '{count}日',
+    summary: {
+      title: '注文概要',
+      orderTotal: '注文合計',
+      remainingBudget: '残りの予算',
+      leadTime: '注文リードタイム',
+      itemCount: '注文品目数'
+    },
+    leadTimeNote: '注文リードタイムは、含まれる品目の中で最も長いリードタイムです。最も遅い品目が到着した時点で注文が完了するためです。',
+    placeOrder: '注文を確定',
+    submitting: '送信中...',
+    orderPlaced: '注文 {orderNumber} を送信しました。',
+    expectedDelivery: '納品予定日',
+    viewOrders: '注文一覧で確認',
+    loadError: '需要予測の読み込みに失敗しました',
+    submitError: '補充発注の送信に失敗しました。もう一度お試しください。'
   },
 
   // Filters
