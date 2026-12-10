@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,11 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No restock orders have been submitted yet.',
+    placeRestockOrder: 'Plan a restock order',
+    submittedStatus: 'Submitted',
+    daysCount: '{count} days',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -125,7 +131,10 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
+      actualDelivery: 'Actual Delivery',
+      submittedDate: 'Submitted',
+      totalCost: 'Total Cost',
+      leadTime: 'Lead Time'
     }
   },
 
@@ -186,6 +195,42 @@ export default {
       trend: 'Trend',
       period: 'Period'
     }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    subtitle: 'Plan a restock order for items with rising demand within a budget',
+    budget: 'Restock Budget',
+    candidates: 'Restock Candidates',
+    noCandidates: 'No items need restocking. Forecasted demand does not exceed current demand.',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      recommendedQty: 'Recommended Qty',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    partialFill: '{qty} of {gap}',
+    partial: 'Partial',
+    days: '{count} days',
+    summary: {
+      title: 'Order Summary',
+      orderTotal: 'Order Total',
+      remainingBudget: 'Remaining Budget',
+      leadTime: 'Order Lead Time',
+      itemCount: 'Items in Order'
+    },
+    leadTimeNote: 'Order lead time is the longest lead time among the included items, since the order is complete only when the slowest item arrives.',
+    placeOrder: 'Place Order',
+    submitting: 'Submitting...',
+    orderPlaced: 'Order {orderNumber} submitted.',
+    expectedDelivery: 'Expected delivery',
+    viewOrders: 'View in Orders',
+    loadError: 'Failed to load demand forecasts',
+    submitError: 'Failed to submit the restock order. Please try again.'
   },
 
   // Filters
